@@ -315,6 +315,7 @@ village center.
 | `villagelife:workstations` (block) | Blocks that count as workstations in a workplace. Add your profession's workstation here |
 | `villagelife:storage_containers` (block) | Blocks that count as storage (chests, barrels; also `#c:chests`, `#c:barrels`) |
 | `villagelife:decor_windows` (block) | Blocks that count as windows for seasonal decoration (glass, glass panes, stained variants; also `#c:glass_blocks`, `#c:glass_panes`). Since 1.8 |
+| `villagelife:no_winter` (biomes, `tags/worldgen/biome/`) | Biomes without snow and winter weather: the desert and all jungles. Since 2.1 |
 | `villagelife:archer_weapons` (item) | Weapons archers take from storage (default: bow) |
 
 Tags merge with the built-in ones unless you set `"replace": true`:
