@@ -2,7 +2,7 @@
 
 # Village Life
 
-**Version:** 1.9.2.1 · **Minecraft Java Edition 26.3** with **NeoForge** · **License:** All Rights Reserved
+**Version:** 2.0 · **Minecraft Java Edition 26.3** with **NeoForge** · **License:** All Rights Reserved
 
 Build your village **exactly the way you like it**, with normal Minecraft blocks and no blueprints. Hang a building marker on the wall, choose what the building is for, and residents move in. They find work, follow a daily routine, make friends, start families and turn your houses into a living village.
 
@@ -24,6 +24,8 @@ Build your village **exactly the way you like it**, with normal Minecraft blocks
 
 They work together: the miner brings ore, the smith forges tools and armor from it, and the storekeeper keeps the chests sorted and supplies the workshops.
 
+**A village that thinks along:** it does the most urgent work first, residents with nothing to do help carrying, and the village window warns you before food or materials run out.
+
 ## 📦 Everything in one window
 Press **B** for the village window: residents, jobs, buildings, economy, defence and a parchment-style map.
 - **Storage overview:** see all storage chests of the village together, search, filter, and take or store items without walking from chest to chest.
@@ -36,7 +38,7 @@ Press **B** for the village window: residents, jobs, buildings, economy, defence
 - Free fast travel between villages with the travel master.
 
 ## 🛡️ Growth and defence
-- Your settlement grows into a village and then a town, with more residents and a larger border.
+- Your settlement grows into a village and then a town, with more residents and more trade.
 - Village laws, co-managers, and plots for your friends.
 - Guards, archers and an alarm bell protect you from bandits who really plunder. Attacks can be turned off.
 
@@ -59,7 +61,7 @@ and `/villagelife debug spawnresident 20` fills it. **These commands overwrite b
 
 ## 📥 Installation
 1. Install Minecraft Java Edition **26.3** with **NeoForge 26.3.0.100** or newer (26.3.x).
-2. Download the mod from Modrinth or CurseForge and put `villagelife-26.3-1.9.2.1.jar` into the `mods` folder, on the server **and** on every player's game.
+2. Download the mod from Modrinth or CurseForge and put `villagelife-26.3-2.0.jar` into the `mods` folder, on the server **and** on every player's game.
 3. Start the game. Everything is in the creative tab "Village Life" and can be crafted in survival:
    - **Village center:** planks in the corners, cobblestone (or other stone) on the sides, paper in the middle.
    - **Building marker (2):** planks + stick + paper (shapeless).

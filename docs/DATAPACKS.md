@@ -54,7 +54,7 @@ otherwise the building scan does not count it as a workstation.
 |---|---|---|---|
 | `workstations` | list of block ids | **required** | Blocks that make a workplace employ this profession |
 | `schedule` | schedule id | `villagelife:default` | Daily plan of workers (see [Daily schedules](#daily-schedules)) |
-| `work_radius` | 4–64 | 24 | How far from the workplace the worker looks for work |
+| `work_radius` | 4–64 | 24 | How far from the workplace the worker looks for work (lumberjacks also fell trees anywhere in their village) |
 | `tool` | item id | – | Basic tool, shown in the village window |
 | `materials` | list of item ids | `[]` | What the worker fetches from storage (shown in the window) |
 | `products` | list of item ids | `[]` | What the worker delivers (shown in the window) |
@@ -79,7 +79,7 @@ village holds fewer than `stock` of the output.
 |---|---|---|---|
 | `inputs` | list of stacks | **required** | What one craft uses up. `item` may be an item tag starting with `#` |
 | `output` | stack | **required** | What one craft makes (no tags) |
-| `stock` | 1–4096 | 64 | Stop crafting while the village has at least this many of the output |
+| `stock` | 1–4096 | 64 | Stop crafting while the village has at least this many of the output. Food (since 2.0): the usual stock; more is made while the storage has room and at least 64 of each input are left |
 | `ticks` | 1–1200 | 40 | Time one craft takes (20 ticks = 1 second) |
 | `level` | 1–5 | 1 | Experience level the worker needs for this recipe: 1 apprentice, 2 journeyman, 3 skilled worker, 4 master, 5 grandmaster. Workers gain experience by working in their profession (about 2 / 6 / 15 / 30 work days for levels 2–5). Beyond level 1 a worker learns one new recipe (group) per work day, never before its level |
 | `for_each_wood` | true/false | false | Make the recipe for every kind of wood: `{wood}` (e.g. `spruce`), `{logs}` (log tag, e.g. `spruce_logs` / `crimson_stems`), `{log}` (one log, e.g. `spruce_log`), `{wood_block}` (e.g. `spruce_wood` / `crimson_hyphae`) in item names are filled in; copies whose item does not exist are left out |
