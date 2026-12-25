@@ -2,7 +2,7 @@
 
 # Village Life
 
-**Version:** 2.1 · **Minecraft Java Edition 26.3** with **NeoForge** · **License:** All Rights Reserved
+**Version:** 2.1.3 · **Minecraft Java Edition 26.3** with **NeoForge** · **License:** All Rights Reserved
 
 Build your village **exactly the way you like it**, with normal Minecraft blocks and no blueprints. Hang a building marker on the wall, choose what the building is for, and residents move in. They find work, follow a daily routine, make friends, start families and turn your houses into a living village.
 
@@ -63,7 +63,7 @@ and `/villagelife debug spawnresident 20` fills it. **These commands overwrite b
 
 ## 📥 Installation
 1. Install Minecraft Java Edition **26.3** with **NeoForge 26.3.0.100** or newer (26.3.x).
-2. Download the mod from Modrinth or CurseForge and put `villagelife-26.3-2.1.jar` into the `mods` folder, on the server **and** on every player's game.
+2. Download the mod from Modrinth or CurseForge and put `villagelife-26.3-2.1.3.jar` into the `mods` folder, on the server **and** on every player's game.
 3. Start the game. Everything is in the creative tab "Village Life" and can be crafted in survival:
    - **Village center:** planks in the corners, cobblestone (or other stone) on the sides, paper in the middle.
    - **Building marker (2):** planks + stick + paper (shapeless).
